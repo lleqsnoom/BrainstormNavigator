@@ -1,2 +1,6 @@
 # BrainstormNavigator
-Brainstorm Navigator is an AI agentic toolset that guides you from idea to complete product specification. It explores possibilities, alternatives, and tradeoffs while emphasizing critical thinking, self-reflection, and metacognitive reasoning.
+Brainstorm Navigator is an AI agentic toolset that guides product creation from raw idea to complete product specification. It works alongside you through every stage - from problem discovery and user understanding to requirements, architecture, workflows, constraints, and execution planning. The system continuously explores possibilities, compares alternatives, analyzes tradeoffs, and challenges assumptions to transform ambiguous ideas into clear, structured product decisions.
+
+Inspired by modern product management, systems thinking, and architecture decision frameworks, Brainstorm Navigator treats product design as an evolving reasoning process rather than a static document. It combines strategic thinking, technical architecture, iterative refinement, and decision traceability into a single collaborative workflow.
+
+The platform emphasizes critical thinking, self-reflection, and metacognitive reasoning - helping teams uncover blind spots, question default assumptions, surface hidden constraints, and reason explicitly about uncertainty, scalability, feasibility, and long-term system evolution. Instead of generating documents in isolation, it acts as an adaptive thinking partner that guides users from vague intent to production-ready product specifications.
